@@ -1,0 +1,6 @@
+{
+  "name": "Funngro — Teen Earning & Youth Talent Platform",
+  "description": "Funngro connects Indian teenagers and young adults (14–25) with 5,000+ brands for real-world digital projects, skill building, and UPI payouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

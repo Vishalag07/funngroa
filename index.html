@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Funngro for Teens | Earn Money Online &amp; Build Skills in India</title>
+    <meta
+      name="description"
+      content="Discover real earning opportunities for teens and students in India with Funngro. Work on brand projects, develop practical skills and gain experience."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#07AB5F" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#060D09" />
+    <link rel="canonical" href="https://www.funngro.com/teen" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Funngro" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:title" content="Funngro for Teens | Earn Money Online &amp; Build Skills in India" />
+    <meta
+      property="og:description"
+      content="Discover real earning opportunities for teens and students in India with Funngro. Work on brand projects, develop practical skills and gain experience."
+    />
+    <meta property="og:url" content="https://www.funngro.com/teen" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@funngroofficial" />
+    <meta name="twitter:title" content="Funngro for Teens | Earn Money Online &amp; Build Skills in India" />
+    <meta
+      name="twitter:description"
+      content="Discover real earning opportunities for teens and students in India with Funngro. Work on brand projects, develop practical skills and gain experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = window.localStorage.getItem('funngro-theme');
+          var pref = stored === 'light' || stored === 'dark' || stored === 'system' ? stored : 'system';
+          var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolved = pref === 'dark' || (pref === 'system' && systemDark) ? 'dark' : 'light';
+          var root = document.documentElement;
+          root.classList.toggle('dark', resolved === 'dark');
+          root.style.colorScheme = resolved;
+          root.dataset.themePreference = pref;
+          root.dataset.resolvedTheme = resolved;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-[#0B1310] antialiased selection:bg-[#07AB5F]/20 selection:text-[#06130A] dark:bg-[#060D09] dark:text-[#F1F7F4] dark:selection:bg-[#07AB5F]/30 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
